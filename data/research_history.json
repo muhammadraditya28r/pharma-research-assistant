@@ -55,11 +55,71 @@
       "topic_title": "A DoE-optimized QuEChERS–HRMS method for the simultaneous determination of pesticides and pharmaceuticals in dairy products",
       "instrument": "HRMS",
       "first_seen_digest": "2026-11-27"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1038/s41598-026-76619-1",
+      "title": "Digital twin-assisted calibration data augmentation for sustainable UV-Vis chemometric analysis of multicomponent drug formulations",
+      "doi": "10.1038/s41598-026-76619-1",
+      "topic_title": "Digital twin-assisted calibration data augmentation for sustainable UV-Vis chemometric analysis of multicomponent drug formulations",
+      "instrument": "UV-Vis spectrophotometer",
+      "first_seen_digest": "2026-12-04"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1039/d6ra09908d",
+      "title": "Development and validation of a central composite design-optimized UA-DLLME-LC-MS/MS method for simultaneous quantification of quetiapine and norquetiapine in human plasma with pharmacokinetic application",
+      "doi": "10.1039/d6ra09908d",
+      "topic_title": "Development and validation of a central composite design-optimized UA-DLLME-LC-MS/MS method for simultaneous quantification of quetiapine and norquetiapine in human plasma with pharmacokinetic application",
+      "instrument": "LC-MS/MS",
+      "first_seen_digest": "2026-12-04"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1039/d6ay00862c",
+      "title": "Simultaneous quantitation of synthetic cathinone positional isomers in wastewater and urine using liquid chromatography-high-resolution mass spectrometry",
+      "doi": "10.1039/d6ay00862c",
+      "topic_title": "Simultaneous quantitation of synthetic cathinone positional isomers in wastewater and urine using liquid chromatography-high-resolution mass spectrometry",
+      "instrument": "LC-MS/MS",
+      "first_seen_digest": "2026-12-04"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1021/acs.analchem.6c05898",
+      "title": "Mitigating Matrix-Induced Variation for Untargeted Metabolomics of Complex Biological Samples",
+      "doi": "10.1021/acs.analchem.6c05898",
+      "topic_title": "Mitigating Matrix-Induced Variation for Untargeted Metabolomics of Complex Biological Samples",
+      "instrument": "LC-MS/MS",
+      "first_seen_digest": "2026-12-04"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1016/j.jcoa.2026.100384",
+      "title": "Non-Ion-Pair Liquid Chromatography–Mass Spectrometry with Differential Protein Precipitation for Highly Sensitive Quantification of Lumasiran",
+      "doi": "10.1016/j.jcoa.2026.100384",
+      "topic_title": "Non-Ion-Pair Liquid Chromatography–Mass Spectrometry with Differential Protein Precipitation for Highly Sensitive Quantification of Lumasiran",
+      "instrument": "LC-MS/MS",
+      "first_seen_digest": "2026-12-04"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1007/s12011-026-05384-z",
+      "title": "Within-Individual Stability of Elemental Profiles and Related Biochemical Biomarkers in Healthy Adults Across Three Monthly Assessments: Analysis of Plasma, Red Blood Cells, and 24-Hour Urine",
+      "doi": "10.1007/s12011-026-05384-z",
+      "topic_title": "Within-Individual Stability of Elemental Profiles and Related Biochemical Biomarkers in Healthy Adults Across Three Monthly Assessments: Analysis of Plasma, Red Blood Cells, and 24-Hour Urine",
+      "instrument": "ICP-MS",
+      "first_seen_digest": "2026-12-04"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1039/d6tb01712f",
+      "title": "CuO decorated amine-functionalized mesoporous silica interface for subnanomolar electrochemical detection of vitamin B12 via batch-injection analysis",
+      "doi": "10.1039/d6tb01712f",
+      "topic_title": "CuO decorated amine-functionalized mesoporous silica interface for subnanomolar electrochemical detection of vitamin B12 via batch-injection analysis",
+      "instrument": "Electrochemical sensor",
+      "first_seen_digest": "2026-12-04"
     }
   ],
   "digests": [
     {
       "digest_id": "2026-11-27",
+      "topic_count": 7
+    },
+    {
+      "digest_id": "2026-12-04",
       "topic_count": 7
     }
   ]
