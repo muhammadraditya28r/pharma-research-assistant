@@ -111,6 +111,62 @@
       "topic_title": "CuO decorated amine-functionalized mesoporous silica interface for subnanomolar electrochemical detection of vitamin B12 via batch-injection analysis",
       "instrument": "Electrochemical sensor",
       "first_seen_digest": "2026-12-04"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1248/cpb.c26-00423",
+      "title": "Study on Elemental Impurity Test Methods for the Japanese Standards of Quasi-Drug Ingredients I: Microwave Digestion-Inductively Coupled Plasma Mass Spectrometry and Energy-Dispersive X-Ray Fluorescence",
+      "doi": "10.1248/cpb.c26-00423",
+      "topic_title": "Study on Elemental Impurity Test Methods for the Japanese Standards of Quasi-Drug Ingredients I: Microwave Digestion-Inductively Coupled Plasma Mass Spectrometry and Energy-Dispersive X-Ray Fluorescence",
+      "instrument": "ICP-MS and EDXRF",
+      "first_seen_digest": "2026-12-12"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1039/d6ra10153d",
+      "title": "Comparison of orthogonal fluorescent probes for IgG N -glycan analysis",
+      "doi": "10.1039/d6ra10153d",
+      "topic_title": "Comparison of orthogonal fluorescent probes for IgG N -glycan analysis",
+      "instrument": "HILIC-UPLC",
+      "first_seen_digest": "2026-12-12"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.5281/zenodo.24999625",
+      "title": "Development and Validation of a Sensitive LC–MS/MS Method for the Simultaneous Determination of N-Nitrosodimethylamine (NDMA) and N-Nitrosodiisopropylamine (NDIPA) in Toluene",
+      "doi": "10.5281/zenodo.24999625",
+      "topic_title": "Development and Validation of a Sensitive LC–MS/MS Method for the Simultaneous Determination of N-Nitrosodimethylamine (NDMA) and N-Nitrosodiisopropylamine (NDIPA) in Toluene",
+      "instrument": "LC-MS/MS",
+      "first_seen_digest": "2026-12-12"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1016/j.heliyon.2026.e45862",
+      "title": "Analytical method development, validation and in-vitro determination of Fusidic acid in SLN formulation by reversed phase HPLC",
+      "doi": "10.1016/j.heliyon.2026.e45862",
+      "topic_title": "Analytical method development, validation and in-vitro determination of Fusidic acid in SLN formulation by reversed phase HPLC",
+      "instrument": "RP-HPLC",
+      "first_seen_digest": "2026-12-12"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1038/s41598-026-76944-5",
+      "title": "Sustainable UPLC analysis of pregabalin assay, dissolution, and forced degradation using green chromatography coupled with comprehensive greenness evaluation tools",
+      "doi": "10.1038/s41598-026-76944-5",
+      "topic_title": "Sustainable UPLC analysis of pregabalin assay, dissolution, and forced degradation using green chromatography coupled with comprehensive greenness evaluation tools",
+      "instrument": "UPLC",
+      "first_seen_digest": "2026-12-12"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1007/s11306-026-02569-4",
+      "title": "Reversed-phase chromatography for integrated blood and fecal exposomics and metabolomics: a benchmarking and guiding study with NIST reference materials",
+      "doi": "10.1007/s11306-026-02569-4",
+      "topic_title": "Reversed-phase chromatography for integrated blood and fecal exposomics and metabolomics: a benchmarking and guiding study with NIST reference materials",
+      "instrument": "RP-LC-HRMS",
+      "first_seen_digest": "2026-12-12"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1021/acscentsci.6c01600",
+      "title": "Learning from Heterogeneous Literature for Transferable Chiral Separation Prediction",
+      "doi": "10.1021/acscentsci.6c01600",
+      "topic_title": "Learning from Heterogeneous Literature for Transferable Chiral Separation Prediction",
+      "instrument": "Chiral HPLC",
+      "first_seen_digest": "2026-12-12"
     }
   ],
   "digests": [
@@ -120,6 +176,10 @@
     },
     {
       "digest_id": "2026-12-04",
+      "topic_count": 7
+    },
+    {
+      "digest_id": "2026-12-12",
       "topic_count": 7
     }
   ]
