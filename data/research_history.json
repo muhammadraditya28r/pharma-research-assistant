@@ -167,6 +167,62 @@
       "topic_title": "Learning from Heterogeneous Literature for Transferable Chiral Separation Prediction",
       "instrument": "Chiral HPLC",
       "first_seen_digest": "2026-12-12"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.5530/ijper.20275172",
+      "title": "Designing and Optimisation of QbD Guided Green NADES Based RP-HPLC Method for Stability-Indicating Analysis of Cyclophosphamide: An Agree Assessment",
+      "doi": "10.5530/ijper.20275172",
+      "topic_title": "Designing and Optimisation of QbD Guided Green NADES Based RP-HPLC Method for Stability-Indicating Analysis of Cyclophosphamide: An Agree Assessment",
+      "instrument": "RP-HPLC",
+      "first_seen_digest": "2026-12-18"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1039/d6ay02270g",
+      "title": "Development and validation of a simple one-step voltammetric method for the determination of gefitinib in lung tissue samples using a bare glassy carbon electrode",
+      "doi": "10.1039/d6ay02270g",
+      "topic_title": "Development and validation of a simple one-step voltammetric method for the determination of gefitinib in lung tissue samples using a bare glassy carbon electrode",
+      "instrument": "Voltammetry (Glassy Carbon Electrode)",
+      "first_seen_digest": "2026-12-18"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1016/j.microc.2026.120604",
+      "title": "Poly(acrylamide-co-METAC) hydrogel as an integrated sampling and colorimetric platform for on-site detection of TNT residues",
+      "doi": "10.1016/j.microc.2026.120604",
+      "topic_title": "Poly(acrylamide-co-METAC) hydrogel as an integrated sampling and colorimetric platform for on-site detection of TNT residues",
+      "instrument": "Colorimetric analysis",
+      "first_seen_digest": "2026-12-18"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.3390/w18243166",
+      "title": "Simultaneous Determination of 48 Antibiotics by Online Solid-Phase Extraction Combined with HPLC–MS/MS in Surface Water",
+      "doi": "10.3390/w18243166",
+      "topic_title": "Simultaneous Determination of 48 Antibiotics by Online Solid-Phase Extraction Combined with HPLC–MS/MS in Surface Water",
+      "instrument": "HPLC–MS/MS",
+      "first_seen_digest": "2026-12-18"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1016/j.sampre.2026.100266",
+      "title": "Recent advances in sorbent material design and application for sample preparation of pesticides",
+      "doi": "10.1016/j.sampre.2026.100266",
+      "topic_title": "Recent advances in sorbent material design and application for sample preparation of pesticides",
+      "instrument": "General analytical instrumentation",
+      "first_seen_digest": "2026-12-18"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.3390/s26247792",
+      "title": "Choosing a Laser Speckle Pattern Experimental Configuration for Milk Testing",
+      "doi": "10.3390/s26247792",
+      "topic_title": "Choosing a Laser Speckle Pattern Experimental Configuration for Milk Testing",
+      "instrument": "Laser Speckle Pattern Imaging",
+      "first_seen_digest": "2026-12-18"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1038/s41598-026-83904-6",
+      "title": "Integrated experimental and molecular-level investigation of methylene blue adsorption onto bamboo-derived activated carbon",
+      "doi": "10.1038/s41598-026-83904-6",
+      "topic_title": "Integrated experimental and molecular-level investigation of methylene blue adsorption onto bamboo-derived activated carbon",
+      "instrument": "FTIR, N2 physisorption",
+      "first_seen_digest": "2026-12-18"
     }
   ],
   "digests": [
@@ -180,6 +236,10 @@
     },
     {
       "digest_id": "2026-12-12",
+      "topic_count": 7
+    },
+    {
+      "digest_id": "2026-12-18",
       "topic_count": 7
     }
   ]
