@@ -223,6 +223,62 @@
       "topic_title": "Integrated experimental and molecular-level investigation of methylene blue adsorption onto bamboo-derived activated carbon",
       "instrument": "FTIR, N2 physisorption",
       "first_seen_digest": "2026-12-18"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.25258/ijddt.16.85s.46",
+      "title": "Characterization and Quantification Approach for Process Impurities and Major Photo Degradants in Phytonadione Injectable Emulsion Dosage Form",
+      "doi": "10.25258/ijddt.16.85s.46",
+      "topic_title": "Characterization and Quantification Approach for Process Impurities and Major Photo Degradants in Phytonadione Injectable Emulsion Dosage Form",
+      "instrument": "HPLC, LC-MS, NMR",
+      "first_seen_digest": "2026-12-25"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1039/d6ra09484h",
+      "title": "Copper-based metal organic frameworks and their composites for advanced energy storage and multifunctional applications",
+      "doi": "10.1039/d6ra09484h",
+      "topic_title": "Copper-based metal organic frameworks and their composites for advanced energy storage and multifunctional applications",
+      "instrument": "XRD, SEM, BET, XPS",
+      "first_seen_digest": "2026-12-25"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.5281/zenodo.25370152",
+      "title": "A Comprehensive Study on Equipment Qualification For HPLC And Tablet Compression Machine",
+      "doi": "10.5281/zenodo.25370152",
+      "topic_title": "A Comprehensive Study on Equipment Qualification For HPLC And Tablet Compression Machine",
+      "instrument": "HPLC, Tablet Compression Machine",
+      "first_seen_digest": "2026-12-25"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1039/d6ra09601h",
+      "title": "Effect of O- and N-containing building blocks on the porosity and antibiotic adsorption of hypercrosslinked polymers",
+      "doi": "10.1039/d6ra09601h",
+      "topic_title": "Effect of O- and N-containing building blocks on the porosity and antibiotic adsorption of hypercrosslinked polymers",
+      "instrument": "FTIR, BET",
+      "first_seen_digest": "2026-12-25"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.3390/analytica0004737362",
+      "title": "Development and Sustainability Assessment of an HPLC-UV Method for the Determination of Some Selective Serotonin Reuptake Inhibitors in Bulk Drug and Human Plasma",
+      "doi": "10.3390/analytica0004737362",
+      "topic_title": "Development and Sustainability Assessment of an HPLC-UV Method for the Determination of Some Selective Serotonin Reuptake Inhibitors in Bulk Drug and Human Plasma",
+      "instrument": "HPLC-UV",
+      "first_seen_digest": "2026-12-25"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1016/j.jchromb.2026.125421",
+      "title": "Development and validation of a simple and arapid LC–MS/MS assay for the determination of cytidine deaminase activity in human serum",
+      "doi": "10.1016/j.jchromb.2026.125421",
+      "topic_title": "Development and validation of a simple and arapid LC–MS/MS assay for the determination of cytidine deaminase activity in human serum",
+      "instrument": "LC-MS/MS",
+      "first_seen_digest": "2026-12-25"
+    },
+    {
+      "paper_id": "doi:https://doi.org/10.1039/d6ra09991b",
+      "title": "Can intelligent sensors transform microplastic monitoring in aquatic environments? Emerging technologies, analytical challenges and aquatic applications",
+      "doi": "10.1039/d6ra09991b",
+      "topic_title": "Can intelligent sensors transform microplastic monitoring in aquatic environments? Emerging technologies, analytical challenges and aquatic applications",
+      "instrument": "Electrochemical sensors, SERS, Microfluidics",
+      "first_seen_digest": "2026-12-25"
     }
   ],
   "digests": [
@@ -240,6 +296,10 @@
     },
     {
       "digest_id": "2026-12-18",
+      "topic_count": 7
+    },
+    {
+      "digest_id": "2026-12-25",
       "topic_count": 7
     }
   ]
